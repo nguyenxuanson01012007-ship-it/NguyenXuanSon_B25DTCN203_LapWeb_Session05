@@ -1,0 +1,33 @@
+/* CSS Externsl :
+    1.Tại thư mục gốc của dự án,tạo 1 file có định dạng mở rộng .css
+    2.Tróng file HTML,tại thẻ head ,sử dụng link để kiên kết 2 file với nhau 
+*/
+.box{
+    background-color: darkviolet;
+    color: beige;
+}
+
+.heading-3{
+    color: blue !important;
+}
+
+.button{
+    height: 40px;
+    min-width: 80px;
+    background-color: rgb(34, 0, 255);
+    color: azure;
+    border-radius: 10px 20px;
+}
+
+.button:hover{
+    background-color: red;
+    cursor: pointer;
+}
+
+.button:focus{
+    background-color: brown;
+}
+
+.button:active{
+    background-color: aqua;
+}

@@ -1,0 +1,21 @@
+.app {
+    background-color: #f4f4f9;
+    width: 1000px;
+
+}
+.heading{
+    line-height: 2%;
+    color: #1e90ff;
+    text-align: center;
+    
+}
+.header {
+    word-spacing: 3px; 
+}
+.main {
+    margin-top: 80px;
+}
+
+.address {
+    margin-top: 0;
+}
